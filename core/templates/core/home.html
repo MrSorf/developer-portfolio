@@ -146,21 +146,48 @@
     }
 
     @media (max-width: 650px) {
-        nav {
-            flex-direction: column;
-            gap: 15px;
-        }
-
-        nav ul {
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 15px;
-        }
-
-        section {
-            padding: 60px 7%;
-        }
+    nav {
+        flex-direction: column;
+        gap: 15px;
     }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    #home {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+        min-height: auto;
+        padding: 50px 20px;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .hero-text h1 {
+        font-size: clamp(2rem, 9vw, 2.8rem);
+    }
+
+    .hero-text h2 {
+        font-size: 1.2rem;
+    }
+
+    .hero-image img {
+        width: 80%;
+        max-width: 280px;
+        height: auto;
+        aspect-ratio: 4 / 5;
+    }
+
+    section {
+        padding: 50px 25px;
+    }
+}
 </style>
 </head>
 <body>
